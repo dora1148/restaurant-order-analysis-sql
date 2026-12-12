@@ -6,7 +6,7 @@ Analyzed quarterly restaurant order and menu data in SQL to find top-selling dis
 ## Tools & Data
 - Database: MySQL
 - Tables: menu_items (32 items) and order_details (12,234 records)
-- Skills: JOIN, GROUP BY, SUM, COUNT, HOUR, CTE, RANK
+- Skills: JOIN, GROUP BY, SUM, COUNT
 
 ## Key Findings
 - Revenue vs. Volume: Italian food made the most money (49462.70), while Asian and Mexican items had more total orders.
