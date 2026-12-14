@@ -10,7 +10,7 @@ Analyzed quarterly restaurant order and menu data in SQL to find top-selling dis
 
 ## Key Findings
 - Revenue vs. Volume: Italian food made the most money (49462.70), while Asian and Mexican items had more total orders.
-- Best & Worst Sellers: Hamburger was ordered the most (622 times), and Chicken Tacos was ordered the least ( times).
+- Best & Worst Sellers: Hamburger was ordered the most (622 times), and Chicken Tacos was ordered the least (123 times).
 - Peak Hours: Orders spiked at lunch (12 PM – 1 PM) and dinner (5 PM – 6 PM), with Asian dishes leading both windows (450 orders during 12 PM – 1 PM and 400 orders during 5 PM – 6 PM).
 
 ## Recommendations
